@@ -365,15 +365,23 @@ p {
 }
 
 .stat-item:nth-child(1) {
-  transform: rotate(-2deg);
+  transform: rotate(-4deg);
 }
 
 .stat-item:nth-child(2) {
-  transform: rotate(0deg);
+  transform: rotate(-2deg);
 }
 
 .stat-item:nth-child(3) {
+  transform: rotate(0deg);
+}
+
+.stat-item:nth-child(4) {
   transform: rotate(2deg);
+}
+
+.stat-item:nth-child(5) {
+  transform: rotate(4deg);
 }
 
 .stat-item:hover {
