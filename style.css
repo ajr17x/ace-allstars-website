@@ -1204,17 +1204,17 @@ p {
   border-bottom: 1px solid var(--color-border);
 }
 
-.squad-info {
+.team-info {
   display: flex;
   flex-direction: column;
 }
 
-.schedule-row .squad {
+.schedule-row .team {
   color: var(--color-text);
   font-weight: 600;
 }
 
-.schedule-row .squad-level {
+.schedule-row .team-level {
   font-size: 12px;
   font-weight: 400;
   color: var(--color-text-muted);
